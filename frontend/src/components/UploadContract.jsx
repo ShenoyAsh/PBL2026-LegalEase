@@ -229,7 +229,7 @@ function UploadContract() {
 
   const handleDriveImport = () => {
     const CLIENT_ID = "870057454239-mkcfl5h6guh3a17e63ss43cchr1hm2em.apps.googleusercontent.com";
-    const API_KEY = "AIzaSyDw6jzfMRGcULmvkqYE718noRZ7CBJK5mk"; // Using the provided key
+    const API_KEY = "API_KEY"; // Using the provided key
     const SCOPES = "https://www.googleapis.com/auth/drive.readonly";
 
     setIsDriveSyncing(true);

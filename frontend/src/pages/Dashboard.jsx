@@ -104,7 +104,7 @@ function Dashboard() {
     { label: "Total Scanned", value: statsData.totalScans, icon: FileText, color: "text-blue-600", bg: "bg-blue-50" },
     { label: "Risks Found", value: statsData.totalRisks, icon: ShieldAlert, color: "text-red-600", bg: "bg-red-50" },
     { label: "Terms Learned", value: statsData.termsLearned, icon: BookOpen, color: "text-amber-600", bg: "bg-amber-50" },
-    { label: "Trust Score", value: "95%", icon: TrendingUp, color: "text-green-600", bg: "bg-green-50" },
+    { label: "Model Accuracy", value: "95%", icon: TrendingUp, color: "text-green-600", bg: "bg-green-50" },
   ];
 
   const dashboardFeatures = [
